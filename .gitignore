@@ -1,0 +1,8 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.keystore
+app/libs/*.aar
+app/src/main/assets/asr/*.onnx
+app/src/main/assets/asr/bpe.model

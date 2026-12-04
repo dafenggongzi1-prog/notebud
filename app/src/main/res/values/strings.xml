@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">笔记助理</string>
+    <string name="shortcut_voice_short">语音记录</string>
+    <string name="shortcut_voice_long">语音记录一句话，自动分类</string>
+</resources>
